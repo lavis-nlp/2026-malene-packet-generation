@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flowgeneration"
+version = "0.1.0"
+
+dependencies = [
+    "matplotlib",
+    "numpy",
+    "tqdm",
+    "pandas",
+    "pgmpy==0.1.26",
+    "scapy",
+    "dpkt",
+    "scikit-learn",
+    "wandb",
+    "tokenizers",
+    "transformers",
+    "mamba_ssm",
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
